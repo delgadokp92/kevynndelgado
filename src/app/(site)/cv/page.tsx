@@ -6,12 +6,12 @@ import PageHeader from "@/components/PageHeader";
 const experience = [
   {
     org: "Bank for International Settlements (BIS)",
-    location: "Manila",
+    location: "Singapore",
     department: "BIS Innovation Hub, Singapore Centre",
     roles: [
       {
         title: "Adviser",
-        period: "Present",
+        period: "May 2026 – Present",
         bullets: [
           "Involved in AI and cross-border fraud-related projects, including Project Nadim, in collaboration with central banks and international partners.",
         ],
@@ -71,10 +71,11 @@ const experience = [
         ],
       },
       {
-        title: "Information Systems Analyst",
+        title: "Information Systems Analyst III / SAS Developer",
         period: "2016 \u2013 2017",
         bullets: [
           "Performed system integration testing and assisted in UAT for BSP information systems.",
+          "Served as SAS Developer, supporting data warehousing and development.",
         ],
       },
       {
@@ -90,6 +91,28 @@ const experience = [
         bullets: [
           "Conducted program testing for SAS code amendments within the BSP Data Warehouse environment.",
           "Developed data extraction and transformation processes for financial reporting.",
+        ],
+      },
+      {
+        title: "Student Intern",
+        period: "Apr 2012 \u2013 May 2012",
+        bullets: [
+          "Developed data queries and reports on the Philippine Banking System using SAS Enterprise Guide.",
+          "Assisted Supervisory and Examination Analysts in creating a new database for newly formatted financial reports.",
+        ],
+      },
+    ],
+  },
+  {
+    org: "Freelance",
+    location: "",
+    department: "",
+    roles: [
+      {
+        title: "Research Statistician",
+        period: "2012 \u2013 2021 (Concurrent)",
+        bullets: [
+          "Engaged clients in developing methodologies for collecting, organizing, and interpreting data to meet business or research objectives.",
         ],
       },
     ],
@@ -188,6 +211,8 @@ const skills = [
       "Clustering (K-Medoids, Hierarchical)",
       "Network Science",
       "Survey & Behavioral Research",
+      "Systematic Literature Review",
+      "Topic Modeling & Bibliometric Analysis",
     ],
   },
   {
@@ -250,7 +275,9 @@ export default function CVPage() {
                   )}
                 </div>
               )}
-              <p className="mb-4 text-sm font-medium text-neutral-400">{entry.department}</p>
+              {entry.department && (
+                <p className="mb-4 text-sm font-medium text-neutral-400">{entry.department}</p>
+              )}
               <div className="space-y-6 border-l border-white/10 pl-5">
                 {entry.roles.map((role, j) => (
                   <div key={j}>

@@ -2,6 +2,7 @@
   "title": "Pharmacy Accessibility & Urbanicity in the Philippines",
   "description": "Geospatial analysis of pharmacy accessibility across urban and rural areas in the Philippines, combining OpenStreetMap pharmacy locations with Philippine Statistics Authority population data. Applies K-Medoids clustering and spatial analysis across 5,436 pharmacies to examine accessibility by urbanicity level and amenity clustering patterns. Companion code repository for the published paper in Healthcare Analytics.",
   "year": "2026",
+  "status": "completed",
   "category": "academic",
   "tags": ["Python", "Geospatial Analysis", "Clustering", "Public Health"],
   "githubUrl": "https://github.com/delgadokp92/pharmacy-urbanicity-philippines"

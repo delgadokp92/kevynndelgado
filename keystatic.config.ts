@@ -105,6 +105,14 @@ export default config({
           label: "Year",
           description: "Year completed or started",
         }),
+        status: fields.select({
+          label: "Status",
+          options: [
+            { label: "Ongoing", value: "ongoing" },
+            { label: "Completed", value: "completed" },
+          ],
+          defaultValue: "completed",
+        }),
         category: fields.select({
           label: "Category",
           options: [

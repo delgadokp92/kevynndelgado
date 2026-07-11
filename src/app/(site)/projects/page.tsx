@@ -53,6 +53,11 @@ export default async function ProjectsPage() {
                 >
                   {categoryLabels[category]}
                 </span>
+                {project.status === "ongoing" && (
+                  <span className="rounded-full border border-amber-400/30 bg-amber-400/5 px-2.5 py-0.5 text-xs font-medium text-amber-400">
+                    Ongoing
+                  </span>
+                )}
               </div>
 
               <p className="text-base font-semibold leading-snug text-white">{project.title}</p>

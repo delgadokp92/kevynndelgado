@@ -24,9 +24,8 @@ const coursesTaught = [
 const quickFacts = [
   { label: "Current Role", value: "Bank Officer V, Bangko Sentral ng Pilipinas" },
   { label: "Academic Post", value: "Assistant Professorial Lecturer II, De La Salle University" },
-  { label: "International", value: "Adviser, BIS Innovation Hub — Project Nadim" },
+  { label: "International", value: "Adviser, BIS Innovation Hub" },
   { label: "Doctoral Study", value: "Doctor in Information Technology, DLSU (In Progress)" },
-  { label: "Based In", value: "Manila, Philippines" },
 ];
 
 export default function AboutPage() {

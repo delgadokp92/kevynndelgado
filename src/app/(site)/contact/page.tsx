@@ -9,6 +9,12 @@ const contactChannels = [
     description: "General inquiries and collaborations",
   },
   {
+    label: "DLSU Email",
+    value: "kevynn.delgado@dlsu.edu.ph",
+    href: "mailto:kevynn.delgado@dlsu.edu.ph",
+    description: "Academic and teaching-related inquiries",
+  },
+  {
     label: "LinkedIn",
     value: "linkedin.com/in/kevynndelgado",
     href: "https://www.linkedin.com/in/kevynndelgado",
@@ -55,10 +61,10 @@ export default function ContactPage() {
 
       <section className="mx-auto mt-16 max-w-5xl">
         <div className="rounded-2xl border border-white/10 bg-white/[0.03] px-6 py-6">
-          <h2 className="text-xs uppercase tracking-[0.2em] text-neutral-500">Location</h2>
+          <h2 className="text-xs uppercase tracking-[0.2em] text-neutral-500">Availability</h2>
           <p className="mt-2 text-base text-neutral-300">
-            Based in <span className="text-white">Manila, Philippines</span>. Open to remote
-            collaborations, international research partnerships, and academic engagements.
+            Open to remote collaborations, international research partnerships, and academic
+            engagements.
           </p>
         </div>
       </section>

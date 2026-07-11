@@ -37,13 +37,16 @@ export default async function PublicationsPage() {
             {/* Stats bar */}
       <div className="mx-auto mt-10 max-w-5xl flex flex-wrap gap-6">
         {[
-          { label: "Total Publications", value: publications.length },
-          { label: "Journal Articles", value: publications.filter((p) => p.venueType === "journal").length },
-          { label: "Conference Papers", value: publications.filter((p) => p.venueType === "conference").length },
+          { label: "Total Publication", value: publications.length },
+          { label: "Journal Article", value: publications.filter((p) => p.venueType === "journal").length },
+          { label: "Conference Paper", value: publications.filter((p) => p.venueType === "conference").length },
         ].map((stat) => (
           <div key={stat.label} className="rounded-xl border border-white/10 bg-white/[0.03] px-5 py-4">
             <p className="text-2xl font-bold text-white">{stat.value}</p>
-            <p className="mt-0.5 text-xs uppercase tracking-widest text-neutral-500">{stat.label}</p>
+            <p className="mt-0.5 text-xs uppercase tracking-widest text-neutral-500">
+              {stat.label}
+              {stat.value === 1 ? "" : "s"}
+            </p>
           </div>
         ))}
       </div>
