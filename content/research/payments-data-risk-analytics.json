@@ -1,6 +1,7 @@
 {
   "title": "Payments Data Management & Risk Analytics",
   "description": "Analytics and risk-monitoring approaches for payments system data, market visibility, and infrastructure performance, supporting evidence-based oversight of retail payment systems.",
+  "type": "policy",
   "status": "ongoing",
   "tags": ["Payments", "Risk Analytics", "Market Visibility"]
 }

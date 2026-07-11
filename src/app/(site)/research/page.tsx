@@ -17,21 +17,73 @@ const statusColors: Record<Status, string> = {
   completed: "text-neutral-400 border-neutral-400/30 bg-neutral-400/5",
 };
 
+type ResearchItem = {
+  slug: string;
+  title: string;
+  description: string;
+  type: string;
+  status: string;
+  tags: readonly string[];
+};
+
+function ResearchGrid({ items }: { items: ResearchItem[] }) {
+  return (
+    <div className="grid gap-6 md:grid-cols-2">
+      {items.map((item) => {
+        const status = item.status as Status;
+        return (
+          <div
+            key={item.slug}
+            className="flex flex-col rounded-2xl border border-white/10 bg-white/[0.03] px-6 py-6 transition hover:border-white/20 hover:bg-white/[0.05]"
+          >
+            <div className="mb-3">
+              <span
+                className={`rounded-full border px-2.5 py-0.5 text-xs font-medium ${statusColors[status]}`}
+              >
+                {statusLabels[status]}
+              </span>
+            </div>
+
+            <p className="text-base font-semibold leading-snug text-white">{item.title}</p>
+
+            <p className="mt-2 flex-1 text-sm leading-6 text-neutral-400">{item.description}</p>
+
+            {item.tags.length > 0 && (
+              <div className="mt-4 flex flex-wrap gap-2">
+                {item.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className="rounded-full border border-white/10 px-2.5 py-0.5 text-xs text-neutral-400"
+                  >
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            )}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
 export default async function ResearchPage() {
   const reader = createReader(process.cwd(), keystaticConfig);
   const rawResearch = await reader.collections.research.all();
 
-  type ResearchEntry = (typeof rawResearch)[number]["entry"] & { slug: string };
-  const research: ResearchEntry[] = rawResearch
+  const research: ResearchItem[] = rawResearch
     .map((r) => ({ slug: r.slug, ...r.entry }))
     .sort((a, b) => a.title.localeCompare(b.title));
+
+  const academicResearch = research.filter((item) => item.type === "research");
+  const policyFocus = research.filter((item) => item.type === "policy");
 
   return (
     <PageContainer>
       <PageHeader
         eyebrow="Research"
         title="Research"
-        description="Current research directions spanning payments analytics, financial crime, digital financial ecosystems, and technology behavior."
+        description="Academic research in progress, alongside the policy and analytics focus areas that come out of current professional work."
       />
 
       <div className="mx-auto mt-10 max-w-5xl">
@@ -41,44 +93,23 @@ export default async function ResearchPage() {
         </p>
       </div>
 
-      <section className="mx-auto mt-10 max-w-5xl grid gap-6 md:grid-cols-2">
-        {research.map((item) => {
-          const status = item.status as Status;
-          return (
-            <div
-              key={item.slug}
-              className="flex flex-col rounded-2xl border border-white/10 bg-white/[0.03] px-6 py-6 transition hover:border-white/20 hover:bg-white/[0.05]"
-            >
-              <div className="mb-3">
-                <span
-                  className={`rounded-full border px-2.5 py-0.5 text-xs font-medium ${statusColors[status]}`}
-                >
-                  {statusLabels[status]}
-                </span>
-              </div>
+      {academicResearch.length > 0 && (
+        <section className="mx-auto mt-10 max-w-5xl">
+          <h2 className="mb-6 text-xs uppercase tracking-[0.2em] text-neutral-500">
+            Active Research
+          </h2>
+          <ResearchGrid items={academicResearch} />
+        </section>
+      )}
 
-              <p className="text-base font-semibold leading-snug text-white">{item.title}</p>
-
-              <p className="mt-2 flex-1 text-sm leading-6 text-neutral-400">
-                {item.description}
-              </p>
-
-              {item.tags.length > 0 && (
-                <div className="mt-4 flex flex-wrap gap-2">
-                  {item.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="rounded-full border border-white/10 px-2.5 py-0.5 text-xs text-neutral-400"
-                    >
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-              )}
-            </div>
-          );
-        })}
-      </section>
+      {policyFocus.length > 0 && (
+        <section className="mx-auto mt-16 max-w-5xl">
+          <h2 className="mb-6 text-xs uppercase tracking-[0.2em] text-neutral-500">
+            Policy &amp; Professional Focus
+          </h2>
+          <ResearchGrid items={policyFocus} />
+        </section>
+      )}
     </PageContainer>
   );
 }

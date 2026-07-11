@@ -1,6 +1,7 @@
 {
   "title": "Cross-Border Fraud Detection & Financial Crime Analytics",
   "description": "Applying machine learning to cross-border information-sharing mechanisms for fraud detection and financial crime prevention, including advisory work on Project Nadim with the BIS Innovation Hub.",
+  "type": "policy",
   "status": "ongoing",
   "tags": ["AI", "Fraud Detection", "AML/CFT", "Cross-Border Payments"]
 }

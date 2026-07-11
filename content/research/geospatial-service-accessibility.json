@@ -1,6 +1,7 @@
 {
   "title": "Geospatial Accessibility of Financial & Healthcare Infrastructure",
   "description": "Geospatial analytics research examining physical accessibility to financial (banking, ATM) and healthcare (diagnostic laboratory) infrastructure across the Philippines, incorporating disaster-hazard exposure and digital connectivity as compounding factors — extending the geospatial framework applied in prior published pharmacy-accessibility research.",
+  "type": "research",
   "status": "ongoing",
   "tags": ["Geospatial Analysis", "Financial Inclusion", "Healthcare Access", "Disaster Risk"]
 }

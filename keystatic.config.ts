@@ -67,6 +67,15 @@ export default config({
           label: "Description",
           multiline: true,
         }),
+        type: fields.select({
+          label: "Type",
+          description: "Academic research/manuscript work vs. a professional/policy focus area",
+          options: [
+            { label: "Research", value: "research" },
+            { label: "Policy Focus", value: "policy" },
+          ],
+          defaultValue: "research",
+        }),
         status: fields.select({
           label: "Status",
           options: [

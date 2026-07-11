@@ -1,6 +1,7 @@
 {
   "title": "Digital Financial Ecosystems & Open Finance",
-  "description": "Research on digital regulatory infrastructure, supervisory technology, and Open Finance in Payments, with a focus on emerging-economy contexts and interoperability.",
+  "description": "Policy and analytics focus on digital regulatory infrastructure, supervisory technology, and Open Finance in Payments, with an emphasis on emerging-economy contexts and interoperability.",
+  "type": "policy",
   "status": "active",
   "tags": ["Open Finance", "Supervisory Technology", "Emerging Economies"]
 }
