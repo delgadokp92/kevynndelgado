@@ -73,6 +73,7 @@ export default async function ResearchPage() {
 
   const research: ResearchItem[] = rawResearch
     .map((r) => ({ slug: r.slug, ...r.entry }))
+    .filter((item) => item.status !== "completed") // completed work belongs on Publications
     .sort((a, b) => a.title.localeCompare(b.title));
 
   const academicResearch = research.filter((item) => item.type === "research");
