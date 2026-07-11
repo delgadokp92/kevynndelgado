@@ -10,6 +10,17 @@ const researchFoci = [
   "Cross-border payments and interoperability",
 ];
 
+const coursesTaught = [
+  "Data & Business Analytics",
+  "Exploratory Data Analysis",
+  "Foundation Course in Statistics",
+  "Linear Models",
+  "Statistics for Research",
+  "Trends in Information Systems",
+  "Introduction to Business Performance and Performance Management Systems",
+  "Data Analysis",
+];
+
 const quickFacts = [
   { label: "Current Role", value: "Bank Officer V, Bangko Sentral ng Pilipinas" },
   { label: "Academic Post", value: "Assistant Professorial Lecturer II, De La Salle University" },
@@ -80,6 +91,24 @@ export default function AboutPage() {
             </div>
           ))}
         </div>
+      </section>
+
+      {/* Teaching */}
+      <section className="mx-auto mt-16 max-w-5xl">
+        <h2 className="mb-6 text-xs uppercase tracking-[0.2em] text-neutral-500">
+          Courses Taught
+        </h2>
+        <ul className="grid gap-3 sm:grid-cols-2">
+          {coursesTaught.map((course) => (
+            <li
+              key={course}
+              className="flex items-start gap-3 rounded-xl border border-white/10 bg-white/[0.03] px-5 py-4 text-sm text-neutral-300"
+            >
+              <span className="mt-0.5 h-1.5 w-1.5 flex-shrink-0 rounded-full bg-neutral-400" />
+              {course}
+            </li>
+          ))}
+        </ul>
       </section>
 
       {/* Research Focus */}

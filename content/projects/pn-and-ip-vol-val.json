@@ -1,0 +1,8 @@
+{
+  "title": "PESONet & InstaPay Volume & Value Monitor",
+  "description": "A small Streamlit dashboard that pulls live PESONet and InstaPay volume and value data directly from BSP-published sources, with dynamic header detection, offline caching fallback, interactive trend charts, and CSV export. A minor demonstration of what's possible with just GitHub and Streamlit, without a database or ETL pipeline.",
+  "year": "2026",
+  "category": "data-science",
+  "tags": ["Python", "Streamlit", "Payments", "BSP Data"],
+  "githubUrl": "https://github.com/delgadokp92/PN-and-IP-Vol-Val"
+}

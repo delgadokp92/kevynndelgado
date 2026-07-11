@@ -172,6 +172,36 @@ const publications = [
   },
 ];
 
+const skills = [
+  {
+    group: "Languages & Tools",
+    items: ["Python", "SAS", "SQL", "Streamlit"],
+  },
+  {
+    group: "Data Science & Analytics",
+    items: ["pandas", "NumPy", "scikit-learn", "geopandas", "Plotly", "Statistical Modeling"],
+  },
+  {
+    group: "Research Methods",
+    items: [
+      "Geospatial Analysis",
+      "Clustering (K-Medoids, Hierarchical)",
+      "Network Science",
+      "Survey & Behavioral Research",
+    ],
+  },
+  {
+    group: "Domain Expertise",
+    items: [
+      "AML/CFT Analytics",
+      "Payments Systems Data & Policy",
+      "Financial Crime Analytics",
+      "Regulatory & Supervisory Technology",
+      "Enterprise Data Warehousing",
+    ],
+  },
+];
+
 // ─── Section Heading ─────────────────────────────────────────────────────────
 
 function SectionHeading({ children }: { children: React.ReactNode }) {
@@ -190,7 +220,7 @@ export default function CVPage() {
       <PageHeader
         eyebrow="Credentials"
         title="Curriculum Vitae"
-        description="Over a decade of central banking, data science, academic, and research experience across payments, AML/CFT analytics, and supervisory technology."
+        description="Kevynn Delgado, MBA, MSDS — over a decade of central banking, data science, academic, and research experience across payments, AML/CFT analytics, and supervisory technology."
       />
 
       {/* Download prompt */}
@@ -263,6 +293,28 @@ export default function CVPage() {
                     </div>
                     <p className="mt-3 text-sm leading-7 text-neutral-400">{role.description}</p>
                   </div>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* ── Skills ──────────────────────────────────────────────────── */}
+      <section className="mx-auto mt-20 max-w-5xl">
+        <SectionHeading>Skills</SectionHeading>
+        <div className="grid gap-8 sm:grid-cols-2">
+          {skills.map((group) => (
+            <div key={group.group}>
+              <p className="mb-3 text-sm font-semibold text-neutral-200">{group.group}</p>
+              <div className="flex flex-wrap gap-2">
+                {group.items.map((item) => (
+                  <span
+                    key={item}
+                    className="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1 text-xs text-neutral-300"
+                  >
+                    {item}
+                  </span>
                 ))}
               </div>
             </div>

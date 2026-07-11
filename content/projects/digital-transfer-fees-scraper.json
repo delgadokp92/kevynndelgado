@@ -1,0 +1,9 @@
+{
+  "title": "Digital Transfer Fees Scraper",
+  "description": "Tracks InstaPay and PESONet transfer fees across BSP-supervised banks, e-wallets, and EMIs by scraping official websites, press releases, and social channels. Uses an LLM for fee extraction instead of regex parsing, with a browser-automation fallback for JavaScript-heavy sites, structure-change detection, and a searchable dashboard with full source audit trails. Runs daily via GitHub Actions. Still an ongoing pet project.",
+  "year": "2026",
+  "category": "data-science",
+  "tags": ["Python", "Streamlit", "LLM", "Web Scraping", "Payments"],
+  "githubUrl": "https://github.com/delgadokp92/digital-transfer-fees-scraper",
+  "demoUrl": "https://digital-transfer-fees-osint.streamlit.app/"
+}

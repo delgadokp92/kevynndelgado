@@ -12,6 +12,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://kevynndelgado.com"),
   title: "Kevynn Delgado",
   description:
     "Professional portfolio of Kevynn Delgado — research, data science, publications, projects, and policy work.",

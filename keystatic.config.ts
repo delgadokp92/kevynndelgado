@@ -120,8 +120,11 @@ export default config({
           label: "Tags",
           itemLabel: (props) => props.value || "Tag",
         }),
-        link: fields.url({
-          label: "Project Link (optional)",
+        githubUrl: fields.url({
+          label: "GitHub URL (optional)",
+        }),
+        demoUrl: fields.url({
+          label: "Live Demo URL (optional)",
         }),
       },
     }),
