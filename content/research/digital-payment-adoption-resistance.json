@@ -1,7 +1,7 @@
 {
-  "title": "Digital Payment Adoption & Technology Resistance",
-  "description": "Systematic literature review research examining consumer resistance to and adoption barriers for digital payment technologies, combining manual synthesis with AI-assisted text analysis (topic modeling, bibliometric mapping) to identify structural gaps in adoption theory and the sustainability of adoption over time.",
+  "title": "Digital Payment Adoption Behavior Among Philippine MSMEs",
+  "description": "Doctoral research examining digital payment adoption among Philippine MSMEs, including how security breaches and other disruptive events shape adoption and resistance behavior over time. Grounded in systematic literature review work combining manual synthesis with AI-assisted text analysis (topic modeling, bibliometric mapping) to map structural gaps in adoption theory.",
   "type": "research",
   "status": "ongoing",
-  "tags": ["Digital Payments", "Technology Resistance", "Adoption Theory", "Systematic Review"]
+  "tags": ["Digital Payments", "MSMEs", "Technology Resistance", "Adoption Theory", "Systematic Review"]
 }
