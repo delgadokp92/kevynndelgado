@@ -13,9 +13,7 @@ const experience = [
         title: "Adviser",
         period: "Present",
         bullets: [
-          "Advising on Project Nadim, a cross-border initiative exploring international information-sharing mechanisms to strengthen fraud detection and financial crime prevention.",
-          "Contributing to the design and evaluation of proof-of-concept approaches for sharing fraud patterns derived from local transaction analytics across jurisdictions.",
-          "Collaborating with central banks and international partners to advance cooperative frameworks for financial crime prevention.",
+          "Involved in AI and cross-border fraud-related projects, including Project Nadim, in collaboration with central banks and international partners.",
         ],
       },
     ],
