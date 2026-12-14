@@ -60,9 +60,9 @@ export default function AboutPage() {
           </p>
           <p>
             Current international engagements include serving as an adviser to the Bank for
-            International Settlements Innovation Hub, involved in AI and cross-border
-            fraud-related projects including Project Nadim, and co-leading the EDKP CC to support
-            data and knowledge collaboration within the central banking ecosystem.
+            International Settlements Innovation Hub, co-leading a cross-border fraud detection
+            initiative and serving as lead adviser to a community of central banks on data and
+            knowledge sharing.
           </p>
           <p>
             Also an active researcher and lecturer with peer-reviewed publications and ongoing

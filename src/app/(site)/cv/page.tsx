@@ -13,7 +13,7 @@ const experience = [
         title: "Adviser",
         period: "May 2026 – Present",
         bullets: [
-          "Involved in AI and cross-border fraud-related projects, including Project Nadim, in collaboration with central banks and international partners.",
+          "Co-leads a cross-border initiative on information sharing for fraud detection, in collaboration with central banks and international partners.",
         ],
       },
     ],
