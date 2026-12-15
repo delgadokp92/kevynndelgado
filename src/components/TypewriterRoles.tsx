@@ -54,7 +54,7 @@ export default function TypewriterRoles() {
 
   return (
     <p className="mb-4 flex items-center gap-2 text-sm uppercase tracking-[0.2em] text-neutral-400">
-      <span className="text-neutral-500">//</span>
+      <span className="text-neutral-500">{"//"}</span>
       <span>
         {displayed}
         <span className="ml-px inline-block w-px animate-pulse bg-neutral-400 align-middle"
