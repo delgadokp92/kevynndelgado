@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 import PageContainer from "@/components/PageContainer";
 import PageHeader from "@/components/PageHeader";
+
+export const metadata: Metadata = {
+  title: "Contact",
+  description:
+    "Contact Kevynn Delgado for research collaborations, academic inquiries, and professional opportunities.",
+};
 
 const contactChannels = [
   {
@@ -26,6 +33,18 @@ const contactChannels = [
     href: "https://github.com/delgadokp92",
     description: "Code, projects, and open-source work",
   },
+  {
+    label: "Google Scholar",
+    value: "Kevynn Delgado on Google Scholar",
+    href: "https://scholar.google.com/citations?user=lT7f3LsAAAAJ",
+    description: "Publications and citations",
+  },
+  {
+    label: "ResearchGate",
+    value: "researchgate.net/profile/Kevynn-Delgado",
+    href: "https://www.researchgate.net/profile/Kevynn-Delgado",
+    description: "Research papers and academic network",
+  },
 ];
 
 export default function ContactPage() {
@@ -47,7 +66,7 @@ export default function ContactPage() {
               rel={channel.href.startsWith("http") ? "noopener noreferrer" : undefined}
               className="group flex flex-col gap-1 rounded-2xl border border-white/10 bg-white/[0.03] px-6 py-5 transition hover:border-white/30 hover:bg-white/[0.06]"
             >
-              <span className="text-xs uppercase tracking-widest text-neutral-500">
+              <span className="text-xs uppercase tracking-widest text-neutral-400">
                 {channel.label}
               </span>
               <span className="text-base font-medium text-white transition group-hover:text-neutral-200">
@@ -61,7 +80,7 @@ export default function ContactPage() {
 
       <section className="mx-auto mt-16 max-w-5xl">
         <div className="rounded-2xl border border-white/10 bg-white/[0.03] px-6 py-6">
-          <h2 className="text-xs uppercase tracking-[0.2em] text-neutral-500">Availability</h2>
+          <h2 className="text-xs uppercase tracking-[0.2em] text-neutral-400">Availability</h2>
           <p className="mt-2 text-base text-neutral-300">
             Open to remote collaborations, international research partnerships, and academic
             engagements.

@@ -1,7 +1,14 @@
+import type { Metadata } from "next";
 import PageContainer from "@/components/PageContainer";
 import PageHeader from "@/components/PageHeader";
 import { createReader } from "@keystatic/core/reader";
 import keystaticConfig from "../../../../keystatic.config";
+
+export const metadata: Metadata = {
+  title: "Research",
+  description:
+    "Doctoral research on the digital divide and reliance on digital channels, and policy and analytics focus areas in payments and financial crime.",
+};
 
 type Status = "active" | "ongoing" | "completed";
 
@@ -88,7 +95,7 @@ export default async function ResearchPage() {
       />
 
       <div className="mx-auto mt-10 max-w-5xl">
-        <p className="text-sm text-neutral-500">
+        <p className="text-sm text-neutral-400">
           Several manuscripts are currently under peer review or in final preparation; details
           will be added here once confirmed for publication.
         </p>
@@ -96,7 +103,7 @@ export default async function ResearchPage() {
 
       {academicResearch.length > 0 && (
         <section className="mx-auto mt-10 max-w-5xl">
-          <h2 className="mb-6 text-xs uppercase tracking-[0.2em] text-neutral-500">
+          <h2 className="mb-6 text-xs uppercase tracking-[0.2em] text-neutral-400">
             Active Research
           </h2>
           <ResearchGrid items={academicResearch} />
@@ -105,7 +112,7 @@ export default async function ResearchPage() {
 
       {policyFocus.length > 0 && (
         <section className="mx-auto mt-16 max-w-5xl">
-          <h2 className="mb-6 text-xs uppercase tracking-[0.2em] text-neutral-500">
+          <h2 className="mb-6 text-xs uppercase tracking-[0.2em] text-neutral-400">
             Policy &amp; Professional Focus
           </h2>
           <ResearchGrid items={policyFocus} />

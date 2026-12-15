@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 import PageContainer from "@/components/PageContainer";
 import PageHeader from "@/components/PageHeader";
+
+export const metadata: Metadata = {
+  title: "About",
+  description:
+    "About Kevynn Delgado: data leader and data scientist in central banking, researcher, and university lecturer.",
+};
 
 const researchFoci = [
   "Digital payments and financial innovation in emerging economies",
@@ -36,7 +43,7 @@ export default function AboutPage() {
 
       {/* Professional Summary */}
       <section className="mx-auto mt-16 max-w-5xl">
-        <h2 className="mb-6 text-xs uppercase tracking-[0.2em] text-neutral-500">
+        <h2 className="mb-6 text-xs uppercase tracking-[0.2em] text-neutral-400">
           Professional Summary
         </h2>
         <div className="space-y-5 text-base leading-8 text-neutral-300">
@@ -62,7 +69,7 @@ export default function AboutPage() {
 
       {/* Quick Facts */}
       <section className="mx-auto mt-16 max-w-5xl">
-        <h2 className="mb-6 text-xs uppercase tracking-[0.2em] text-neutral-500">
+        <h2 className="mb-6 text-xs uppercase tracking-[0.2em] text-neutral-400">
           At a Glance
         </h2>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -71,7 +78,7 @@ export default function AboutPage() {
               key={fact.label}
               className="rounded-xl border border-white/10 bg-white/[0.03] px-5 py-4"
             >
-              <p className="text-xs uppercase tracking-widest text-neutral-500">{fact.label}</p>
+              <p className="text-xs uppercase tracking-widest text-neutral-400">{fact.label}</p>
               <p className="mt-1 text-sm text-neutral-200">{fact.value}</p>
             </div>
           ))}
@@ -80,7 +87,7 @@ export default function AboutPage() {
 
       {/* Teaching */}
       <section className="mx-auto mt-16 max-w-5xl">
-        <h2 className="mb-6 text-xs uppercase tracking-[0.2em] text-neutral-500">
+        <h2 className="mb-6 text-xs uppercase tracking-[0.2em] text-neutral-400">
           Courses Taught
         </h2>
         <ul className="grid gap-3 sm:grid-cols-2">
@@ -98,7 +105,7 @@ export default function AboutPage() {
 
       {/* Research Focus */}
       <section className="mx-auto mt-16 max-w-5xl">
-        <h2 className="mb-6 text-xs uppercase tracking-[0.2em] text-neutral-500">
+        <h2 className="mb-6 text-xs uppercase tracking-[0.2em] text-neutral-400">
           Research Interests
         </h2>
         <ul className="grid gap-3 sm:grid-cols-2">

@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 import PageContainer from "@/components/PageContainer";
 import PageHeader from "@/components/PageHeader";
+
+export const metadata: Metadata = {
+  title: "Curriculum Vitae",
+  description:
+    "Curriculum vitae of Kevynn Delgado: experience at the Bangko Sentral ng Pilipinas and the BIS Innovation Hub, education, publications, and skills.",
+};
 
 // ─── Data ────────────────────────────────────────────────────────────────────
 // Kept in line with the master CV (Delgado, Kevynn - CV.docx). Institutional
@@ -160,16 +167,6 @@ const publicationGroups: { heading: string; items: Publication[] }[] = [
       },
       {
         citation:
-          "Mesina-Romero, B. R., et al. (2026). 2025 report on e-payments measurement: Momentum in motion – Advancing a digital-first payments economy. Bangko Sentral ng Pilipinas (co-author).",
-        link: "https://www.bsp.gov.ph/PaymentAndSettlement/2025_Report_on_E-payments_Measurement.pdf",
-      },
-      {
-        citation:
-          "Mesina-Romero, B. R., et al. (2025). From surge to stability: Digital payments driving a steady transition – 2024 status of digital payments in the Philippines (2024 Report on E-Payments Measurement). Bangko Sentral ng Pilipinas (co-author).",
-        link: "https://www.bsp.gov.ph/PaymentAndSettlement/2024_Report_on_E-payments_Measurement.pdf",
-      },
-      {
-        citation:
           "Delgado, K. P., & Caguiat, M. R. R. (2024). Assessing digital transformation dynamics: A network science analysis of government ICT procurement in pre- and post-COVID-19 Philippines. In 4th International Conference on Advances in Computational Science and Engineering (ICACSE 2023) (pp. 371–389). Springer.",
         link: "https://doi.org/10.1007/978-981-97-2977-7_23",
       },
@@ -284,7 +281,7 @@ const awards = [
 
 function SectionHeading({ children }: { children: React.ReactNode }) {
   return (
-    <h2 className="mb-8 text-xs uppercase tracking-[0.2em] text-neutral-500 after:mt-4 after:block after:h-px after:bg-white/10 after:content-['']">
+    <h2 className="mb-8 text-xs uppercase tracking-[0.2em] text-neutral-400 after:mt-4 after:block after:h-px after:bg-white/10 after:content-['']">
       {children}
     </h2>
   );
@@ -315,7 +312,7 @@ export default function CVPage() {
 
       {/* Download prompt */}
       <div className="mx-auto mt-10 max-w-5xl">
-        <p className="text-sm text-neutral-500">
+        <p className="text-sm text-neutral-400">
           Want the full document?{" "}
           <a
             href="mailto:delgadokp92@gmail.com"
@@ -336,7 +333,7 @@ export default function CVPage() {
                 <div className="mb-1 flex flex-wrap items-baseline justify-between gap-2">
                   <span className="text-base font-semibold text-white">{entry.org}</span>
                   {entry.location && (
-                    <span className="text-xs text-neutral-500">{entry.location}</span>
+                    <span className="text-xs text-neutral-400">{entry.location}</span>
                   )}
                 </div>
               )}
@@ -348,7 +345,7 @@ export default function CVPage() {
                   <div key={j}>
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <span className="text-sm font-semibold text-neutral-200">{role.title}</span>
-                      <span className="text-xs text-neutral-500">{role.period}</span>
+                      <span className="text-xs text-neutral-400">{role.period}</span>
                     </div>
                     <ul className="mt-3 space-y-2">
                       {role.bullets.map((b, k) => (
@@ -374,14 +371,14 @@ export default function CVPage() {
             <div key={i}>
               <div className="mb-1 flex flex-wrap items-baseline justify-between gap-2">
                 <span className="text-base font-semibold text-white">{entry.org}</span>
-                <span className="text-xs text-neutral-500">{entry.location}</span>
+                <span className="text-xs text-neutral-400">{entry.location}</span>
               </div>
               <div className="border-l border-white/10 pl-5">
                 {entry.roles.map((role, j) => (
                   <div key={j}>
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <span className="text-sm font-semibold text-neutral-200">{role.title}</span>
-                      <span className="text-xs text-neutral-500">{role.period}</span>
+                      <span className="text-xs text-neutral-400">{role.period}</span>
                     </div>
                     <p className="mt-3 text-sm leading-7 text-neutral-400">{role.description}</p>
                   </div>
@@ -408,10 +405,10 @@ export default function CVPage() {
                     {edu.institution}{edu.location ? ` • ${edu.location}` : ""}
                   </p>
                 </div>
-                <span className="text-xs text-neutral-500">{edu.period}</span>
+                <span className="text-xs text-neutral-400">{edu.period}</span>
               </div>
               {edu.note && (
-                <p className="mt-2 text-xs text-neutral-500">{edu.note}</p>
+                <p className="mt-2 text-xs text-neutral-400">{edu.note}</p>
               )}
               {edu.detail && (
                 <p className="mt-3 text-sm leading-7 text-neutral-400">{edu.detail}</p>
@@ -440,7 +437,7 @@ export default function CVPage() {
                         href={pub.link}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="mt-2 inline-block break-all text-xs text-neutral-500 underline underline-offset-4 transition hover:text-neutral-300"
+                        className="mt-2 inline-block break-all text-xs text-neutral-400 underline underline-offset-4 transition hover:text-neutral-300"
                       >
                         {pub.link}
                       </a>

@@ -6,10 +6,10 @@ export default function Footer() {
       <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-4 md:flex-row">
         <div className="flex flex-col gap-1 text-center md:text-left">
           <p>© {new Date().getFullYear()} Kevynn Delgado</p>
-          <p className="text-xs text-neutral-600">v{version}</p>
+          <p className="text-xs text-neutral-500">v{version}</p>
         </div>
 
-        <div className="flex items-center gap-5">
+        <div className="flex flex-wrap items-center justify-center gap-5">
           <a
             href="https://github.com/delgadokp92"
             target="_blank"
@@ -17,6 +17,24 @@ export default function Footer() {
             className="transition hover:text-white"
           >
             GitHub
+          </a>
+
+          <a
+            href="https://scholar.google.com/citations?user=lT7f3LsAAAAJ"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition hover:text-white"
+          >
+            Google Scholar
+          </a>
+
+          <a
+            href="https://www.researchgate.net/profile/Kevynn-Delgado"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition hover:text-white"
+          >
+            ResearchGate
           </a>
 
           <a

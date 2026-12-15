@@ -1,32 +1,35 @@
 import Link from "next/link";
+import { createReader } from "@keystatic/core/reader";
+import keystaticConfig from "../../../keystatic.config";
 import TypewriterRoles from "@/components/TypewriterRoles";
 
-const highlights = [
-  {
-    title: "Research",
-    description:
-      "Interdisciplinary research across analytics, payments, policy, and evidence-based decision-making.",
-    href: "/research",
-  },
-  {
-    title: "Publications",
-    description:
-      "Published and ongoing scholarly work, conference outputs, papers, and technical contributions.",
-    href: "/publications",
-  },
-  {
-    title: "Projects",
-    description:
-      "Data science, analytics, and applied technical projects built across academic and professional contexts.",
-    href: "/projects",
-  },
-];
+// The publication shown on the home page. Falls back to the most recent one
+// if this entry is ever renamed or removed.
+const FEATURED_PUBLICATION = "toward-sustainable-digital-payment-adoption";
 
-export default function Home() {
+const cardClass =
+  "flex flex-col rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition hover:border-white/30 hover:bg-white/[0.06]";
+const labelClass = "text-xs uppercase tracking-[0.2em] text-neutral-400";
+
+export default async function Home() {
+  const reader = createReader(process.cwd(), keystaticConfig);
+  const [rawPublications, rawProjects] = await Promise.all([
+    reader.collections.publications.all(),
+    reader.collections.projects.all(),
+  ]);
+
+  const byYearDesc = <T extends { entry: { year: string; title: string } }>(a: T, b: T) =>
+    Number(b.entry.year) - Number(a.entry.year) || a.entry.title.localeCompare(b.entry.title);
+
+  const publication =
+    rawPublications.find((p) => p.slug === FEATURED_PUBLICATION) ??
+    [...rawPublications].sort(byYearDesc)[0];
+  const project = [...rawProjects].sort(byYearDesc)[0];
+
   return (
     <main className="min-h-screen bg-neutral-950 px-6 pt-36 pb-20 text-white">
       <section className="mx-auto max-w-5xl">
-                <TypewriterRoles />
+        <TypewriterRoles />
 
         <h1 className="max-w-4xl text-5xl font-bold tracking-tight md:text-7xl">
           Kevynn Delgado
@@ -46,27 +49,58 @@ export default function Home() {
           </Link>
 
           <Link
-            href="/projects"
+            href="/publications"
             className="rounded-xl border border-white/20 px-6 py-3 font-medium transition hover:border-white/50"
           >
-            Explore Projects
+            Read Publications
           </Link>
         </div>
       </section>
 
-      <section className="mx-auto mt-24 grid max-w-5xl gap-6 md:grid-cols-3">
-        {highlights.map((item) => (
-          <Link
-            key={item.title}
-            href={item.href}
-            className="rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition hover:border-white/30 hover:bg-white/[0.06]"
-          >
-            <h2 className="text-xl font-semibold">{item.title}</h2>
-            <p className="mt-4 leading-7 text-neutral-400">
-              {item.description}
+      <section className="mx-auto mt-24 max-w-5xl">
+        <h2 className={`mb-6 ${labelClass}`}>Recent Work</h2>
+        <div className="grid gap-6 md:grid-cols-3">
+          {publication && (
+            <a
+              href={publication.entry.doi || "/publications"}
+              target={publication.entry.doi ? "_blank" : undefined}
+              rel={publication.entry.doi ? "noopener noreferrer" : undefined}
+              className={cardClass}
+            >
+              <p className={labelClass}>Latest Publication</p>
+              <h3 className="mt-4 text-lg font-semibold leading-snug">{publication.entry.title}</h3>
+              <p className="mt-3 flex-1 text-sm leading-6 text-neutral-400">
+                {publication.entry.venue} ({publication.entry.year})
+              </p>
+              <span className="mt-4 text-sm text-neutral-300">Read the paper &rarr;</span>
+            </a>
+          )}
+
+          {project && (
+            <Link href="/projects" className={cardClass}>
+              <p className={labelClass}>Latest Project</p>
+              <h3 className="mt-4 text-lg font-semibold leading-snug">{project.entry.title}</h3>
+              <div className="mt-3 flex-1">
+                <p className="line-clamp-4 text-sm leading-6 text-neutral-400">
+                  {project.entry.description}
+                </p>
+              </div>
+              <span className="mt-4 text-sm text-neutral-300">See all projects &rarr;</span>
+            </Link>
+          )}
+
+          <Link href="/research" className={cardClass}>
+            <p className={labelClass}>Research</p>
+            <h3 className="mt-4 text-lg font-semibold leading-snug">
+              Digital divide, digital payments, and financial crime analytics
+            </h3>
+            <p className="mt-3 flex-1 text-sm leading-6 text-neutral-400">
+              Doctoral research in progress, alongside the policy and analytics
+              focus areas that come out of current professional work.
             </p>
+            <span className="mt-4 text-sm text-neutral-300">Explore research &rarr;</span>
           </Link>
-        ))}
+        </div>
       </section>
     </main>
   );

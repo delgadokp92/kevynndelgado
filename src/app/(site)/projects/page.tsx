@@ -1,7 +1,14 @@
+import type { Metadata } from "next";
 import PageContainer from "@/components/PageContainer";
 import PageHeader from "@/components/PageHeader";
 import { createReader } from "@keystatic/core/reader";
 import keystaticConfig from "../../../../keystatic.config";
+
+export const metadata: Metadata = {
+  title: "Projects",
+  description:
+    "Data science and analytics projects by Kevynn Delgado, with code on GitHub.",
+};
 
 type Category = "data-science" | "analytics" | "policy" | "academic" | "other";
 
@@ -47,7 +54,7 @@ export default async function ProjectsPage() {
               className="flex flex-col rounded-2xl border border-white/10 bg-white/[0.03] px-6 py-6 transition hover:border-white/20 hover:bg-white/[0.05]"
             >
               <div className="mb-3 flex flex-wrap items-center gap-3">
-                <span className="text-xs font-semibold text-neutral-500">{project.year}</span>
+                <span className="text-xs font-semibold text-neutral-400">{project.year}</span>
                 <span
                   className={`rounded-full border px-2.5 py-0.5 text-xs font-medium ${categoryColors[category]}`}
                 >
@@ -86,7 +93,7 @@ export default async function ProjectsPage() {
                       href={project.githubUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-neutral-500 underline underline-offset-4 transition hover:text-neutral-300"
+                      className="text-neutral-400 underline underline-offset-4 transition hover:text-neutral-300"
                     >
                       View on GitHub
                     </a>
@@ -96,7 +103,7 @@ export default async function ProjectsPage() {
                       href={project.demoUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-neutral-500 underline underline-offset-4 transition hover:text-neutral-300"
+                      className="text-neutral-400 underline underline-offset-4 transition hover:text-neutral-300"
                     >
                       Live Demo
                     </a>
