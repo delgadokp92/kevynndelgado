@@ -33,9 +33,8 @@ export default function Home() {
         </h1>
 
         <p className="mt-6 max-w-3xl text-xl leading-relaxed text-neutral-300">
-          Bridging academia, data science, research, and payments regulation
-          through analytical thinking, evidence-based policy, and technical
-          innovation.
+          Data leader and data scientist in central banking, working at the
+          intersection of payments, financial crime, and AI.
         </p>
 
         <div className="mt-10 flex flex-wrap gap-4">

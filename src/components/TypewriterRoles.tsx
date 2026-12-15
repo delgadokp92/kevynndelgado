@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const roles = ["Professor", "Data Scientist", "Researcher"];
+const roles = ["Data Scientist", "Researcher", "Lecturer"];
 
 const TYPING_SPEED = 90;   // ms per character when typing
 const DELETING_SPEED = 45; // ms per character when deleting

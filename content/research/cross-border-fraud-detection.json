@@ -1,7 +1,12 @@
 {
   "title": "Cross-Border Fraud Detection & Financial Crime Analytics",
-  "description": "Applying machine learning to cross-border information-sharing mechanisms for fraud detection and financial crime prevention, including advisory work with the BIS Innovation Hub.",
+  "description": "Cross-border information sharing to strengthen fraud detection and financial crime prevention, including proof-of-concept approaches for sharing fraud patterns derived from transaction analytics, as an adviser to the BIS Innovation Hub.",
   "type": "policy",
   "status": "ongoing",
-  "tags": ["AI", "Fraud Detection", "AML/CFT", "Cross-Border Payments"]
+  "tags": [
+    "Fraud Detection",
+    "Financial Crime",
+    "Information Sharing",
+    "Cross-Border Payments"
+  ]
 }

@@ -2,12 +2,9 @@ import PageContainer from "@/components/PageContainer";
 import PageHeader from "@/components/PageHeader";
 
 const researchFoci = [
-  "Payments data management, market visibility, and risk analytics",
-  "Open Finance in Payments",
-  "Digital regulatory infrastructure and supervisory technology",
-  "AI-assisted monitoring and compliance frameworks",
-  "Digital financial ecosystems in emerging economies",
-  "Cross-border payments and interoperability",
+  "Digital payments and financial innovation in emerging economies",
+  "Payments data and analytics for oversight and policy",
+  "Technology adoption and digital transformation",
 ];
 
 const coursesTaught = [
@@ -24,7 +21,7 @@ const coursesTaught = [
 const quickFacts = [
   { label: "Current Role", value: "Bank Officer V, Bangko Sentral ng Pilipinas" },
   { label: "Academic Post", value: "Assistant Professorial Lecturer II, De La Salle University" },
-  { label: "International", value: "Adviser, BIS Innovation Hub" },
+  { label: "International", value: "Adviser, BIS Innovation Hub Singapore Centre (on secondment)" },
   { label: "Doctoral Study", value: "Doctor in Information Technology, DLSU (In Progress)" },
 ];
 
@@ -34,7 +31,7 @@ export default function AboutPage() {
       <PageHeader
         eyebrow="Profile"
         title="About"
-        description="Central banking data and regulatory analytics professional, researcher, and lecturer bridging data science, payments policy, and financial integrity."
+        description="Data leader and data scientist in central banking, researcher, and lecturer, working at the intersection of payments, financial crime, and AI."
       />
 
       {/* Professional Summary */}
@@ -44,32 +41,21 @@ export default function AboutPage() {
         </h2>
         <div className="space-y-5 text-base leading-8 text-neutral-300">
           <p>
-            Central banking data and regulatory analytics professional with over a decade of
-            experience at the Bangko Sentral ng Pilipinas spanning AML/CFT analytics, enterprise
-            data systems, and payments data management. Professional work has focused on the design,
-            processing, and analysis of regulatory and transaction data — particularly AML reports
-            and payments datasets — to support supervision, financial integrity, operational
-            decision-making, and policy development.
+            Data leader and data scientist in central banking, working at the intersection of
+            payments, financial crime, and AI. Over a decade at the Bangko Sentral ng Pilipinas,
+            spanning data warehousing, AML/CFT financial intelligence, and, currently, payments data
+            management and analytics for oversight and policy.
           </p>
           <p>
-            Experience spans financial intelligence reporting, data modelling, analytics workflows,
-            and the development of SAS- and Python-based analytical systems supporting AML/CFT
-            operations, inter-agency reporting, and enterprise analytics platforms. More recently,
-            work has focused on payments system data collection, analytics, market visibility, and
-            evidence-based policy support.
+            Adviser to the Bank for International Settlements (BIS) Innovation Hub Singapore Centre,
+            co-leading a cross-border fraud information-sharing initiative among central banks and
+            serving as lead adviser to a community of central banks on data and knowledge sharing in
+            frontier technologies such as AI.
           </p>
           <p>
-            Current international engagements include serving as an adviser to the Bank for
-            International Settlements Innovation Hub, co-leading a cross-border fraud detection
-            initiative and serving as lead adviser to a community of central banks on data and
-            knowledge sharing.
-          </p>
-          <p>
-            Also an active researcher and lecturer with peer-reviewed publications and ongoing
-            doctoral research in technology behavior and digital transformation. Research and policy
-            interests include digital payments, financial innovation in emerging economies, financial
-            crime analytics, technology adoption, and the application of advanced analytics and AI
-            in supervisory and regulatory contexts.
+            University lecturer at De La Salle University and doctoral researcher on the digital
+            divide and reliance on digital channels, with peer-reviewed publications on digital
+            payment adoption, digital transformation, and applied analytics.
           </p>
         </div>
       </section>
@@ -113,7 +99,7 @@ export default function AboutPage() {
       {/* Research Focus */}
       <section className="mx-auto mt-16 max-w-5xl">
         <h2 className="mb-6 text-xs uppercase tracking-[0.2em] text-neutral-500">
-          Policy Focus &amp; Emerging Research Directions
+          Research Interests
         </h2>
         <ul className="grid gap-3 sm:grid-cols-2">
           {researchFoci.map((focus) => (
