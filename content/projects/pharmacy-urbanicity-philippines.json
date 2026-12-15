@@ -4,6 +4,14 @@
   "year": "2026",
   "status": "completed",
   "category": "academic",
-  "tags": ["Python", "Geospatial Analysis", "Clustering", "Public Health"],
-  "githubUrl": "https://github.com/delgadokp92/pharmacy-urbanicity-philippines"
+  "tags": [
+    "Python",
+    "Geospatial Analysis",
+    "Clustering",
+    "Public Health"
+  ],
+  "githubUrl": "https://github.com/delgadokp92/pharmacy-urbanicity-philippines",
+  "image": "/projects/pharmacy-urbanicity-philippines/image.webp",
+  "imageAlt": "Map of Luzon showing pharmacy locations colored by cluster, densest around Metro Manila.",
+  "imageCredit": "Map data © OpenStreetMap contributors"
 }

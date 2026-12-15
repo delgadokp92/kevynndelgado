@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import PageContainer from "@/components/PageContainer";
 import PageHeader from "@/components/PageHeader";
 import { createReader } from "@keystatic/core/reader";
@@ -53,6 +54,24 @@ export default async function ProjectsPage() {
               key={project.slug}
               className="flex flex-col rounded-2xl border border-white/10 bg-white/[0.03] px-6 py-6 transition hover:border-white/20 hover:bg-white/[0.05]"
             >
+              {project.image && (
+                <figure className="-mx-6 -mt-6 mb-5">
+                  <div className="relative aspect-[4/3] overflow-hidden rounded-t-2xl border-b border-white/10">
+                    <Image
+                      src={project.image}
+                      alt={project.imageAlt || project.title}
+                      fill
+                      sizes="(min-width: 768px) 480px, 100vw"
+                      className="object-cover"
+                    />
+                  </div>
+                  {project.imageCredit && (
+                    <figcaption className="px-6 pt-2 text-[11px] text-neutral-400">
+                      {project.imageCredit}
+                    </figcaption>
+                  )}
+                </figure>
+              )}
               <div className="mb-3 flex flex-wrap items-center gap-3">
                 <span className="text-xs font-semibold text-neutral-400">{project.year}</span>
                 <span

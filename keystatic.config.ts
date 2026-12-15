@@ -143,6 +143,20 @@ export default config({
         demoUrl: fields.url({
           label: "Live Demo URL (optional)",
         }),
+        image: fields.image({
+          label: "Thumbnail (optional)",
+          description: "Landscape image, about 4:3. Shown at the top of the project card.",
+          directory: "public/projects",
+          publicPath: "/projects/",
+        }),
+        imageAlt: fields.text({
+          label: "Thumbnail alt text",
+          description: "Describe the image for screen readers.",
+        }),
+        imageCredit: fields.text({
+          label: "Thumbnail credit (optional)",
+          description: "Required attribution, e.g. map data credits.",
+        }),
       },
     }),
   },
