@@ -167,6 +167,16 @@ const publicationGroups: { heading: string; items: Publication[] }[] = [
       },
       {
         citation:
+          "Mesina-Romero, B. R., et al. (2026). 2025 report on e-payments measurement: Momentum in motion \u2013 Advancing a digital-first payments economy. Bangko Sentral ng Pilipinas (co-author).",
+        link: "https://www.bsp.gov.ph/PaymentAndSettlement/2025_Report_on_E-payments_Measurement.pdf",
+      },
+      {
+        citation:
+          "Mesina-Romero, B. R., et al. (2025). From surge to stability: Digital payments driving a steady transition \u2013 2024 status of digital payments in the Philippines (2024 Report on E-Payments Measurement). Bangko Sentral ng Pilipinas (co-author).",
+        link: "https://www.bsp.gov.ph/PaymentAndSettlement/2024_Report_on_E-payments_Measurement.pdf",
+      },
+      {
+        citation:
           "Delgado, K. P., & Caguiat, M. R. R. (2024). Assessing digital transformation dynamics: A network science analysis of government ICT procurement in pre- and post-COVID-19 Philippines. In 4th International Conference on Advances in Computational Science and Engineering (ICACSE 2023) (pp. 371–389). Springer.",
         link: "https://doi.org/10.1007/978-981-97-2977-7_23",
       },
