@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { createReader } from "@keystatic/core/reader";
 import keystaticConfig from "../../../keystatic.config";
@@ -78,10 +79,28 @@ export default async function Home() {
 
           {project && (
             <Link href="/projects" className={cardClass}>
+              {project.entry.image && (
+                <figure className="-mx-6 -mt-6 mb-5">
+                  <div className="relative aspect-[5/2] overflow-hidden rounded-t-2xl border-b border-white/10">
+                    <Image
+                      src={project.entry.image}
+                      alt={project.entry.imageAlt || project.entry.title}
+                      fill
+                      sizes="(min-width: 768px) 320px, 100vw"
+                      className="object-cover"
+                    />
+                  </div>
+                  {project.entry.imageCredit && (
+                    <figcaption className="px-6 pt-2 text-[11px] text-neutral-400">
+                      {project.entry.imageCredit}
+                    </figcaption>
+                  )}
+                </figure>
+              )}
               <p className={labelClass}>Latest Project</p>
               <h3 className="mt-4 text-lg font-semibold leading-snug">{project.entry.title}</h3>
               <div className="mt-3 flex-1">
-                <p className="line-clamp-4 text-sm leading-6 text-neutral-400">
+                <p className={`${project.entry.image ? "line-clamp-3" : "line-clamp-4"} text-sm leading-6 text-neutral-400`}>
                   {project.entry.description}
                 </p>
               </div>
